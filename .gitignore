@@ -1,0 +1,25 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.coverage
+htmlcov/
+
+# Environment files (only ignore real secrets)
+.env
+
+# Editor / OS files
+desktop.ini
+
+# Local ML artifacts (none expected, but safe defaults)
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Docker build caches
+Dockerfile.*
+
